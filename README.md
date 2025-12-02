@@ -126,6 +126,10 @@ StateFlow
 Tambahkan screenshot berikut:
 
 📌 Tampilan list data
+<img width="228" height="158" alt="Screenshot 2025-12-02 213753" src="https://github.com/user-attachments/assets/46b861f1-1265-4c1b-9497-1d7412f8669f" />
+<img width="221" height="59" alt="Screenshot 2025-12-02 213800" src="https://github.com/user-attachments/assets/e74ab31c-9834-4683-8a7d-872c3d2bcf0b" />
+
+
 
 📌 Tampilan form input
 
